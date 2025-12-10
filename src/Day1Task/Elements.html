@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Duplicate Elements</title>
+</head>
+<body>
+
+<script>
+    let arr = [1, 2, 3, 2, 4, 5, 1, 6, 3];
+    let duplicates = [];
+
+    for (let i = 0; i < arr.length; i++) {
+        for (let j = i + 1; j < arr.length; j++) {
+            if (arr[i] === arr[j] && !duplicates.includes(arr[i])) {
+                duplicates.push(arr[i]);
+            }
+        }
+    }
+
+    document.write("Array Elements: " + arr + "<br><br>");
+    document.write("Duplicate Elements: " + duplicates);
+</script>
+
+</body>
+</html>
